@@ -1,0 +1,14 @@
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+soundsystem\croutine.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+soundsystem\croutine.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+soundsystem\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+soundsystem\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

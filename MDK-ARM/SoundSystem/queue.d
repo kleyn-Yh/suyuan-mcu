@@ -1,0 +1,15 @@
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+soundsystem\queue.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdlib.h
+soundsystem\queue.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\string.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+soundsystem\queue.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+soundsystem\queue.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+soundsystem\queue.o: ../Core/Inc/FreeRTOSConfig.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+soundsystem\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

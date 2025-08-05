@@ -1,0 +1,12 @@
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+soundsystem\list.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdlib.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+soundsystem\list.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+soundsystem\list.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+soundsystem\list.o: ../Core/Inc/FreeRTOSConfig.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+soundsystem\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

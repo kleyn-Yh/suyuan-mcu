@@ -1,0 +1,16 @@
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+soundsystem\tasks.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdlib.h
+soundsystem\tasks.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\string.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+soundsystem\tasks.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+soundsystem\tasks.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+soundsystem\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+soundsystem\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

@@ -1,0 +1,14 @@
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+soundsystem\stream_buffer.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+soundsystem\stream_buffer.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\string.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+soundsystem\stream_buffer.o: D:\KEIL_V5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+soundsystem\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+soundsystem\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h
